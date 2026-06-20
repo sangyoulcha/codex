@@ -1,0 +1,26 @@
+outputs/
+
+# Common transient files
+*.log
+*.tmp
+*.temp
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+
+# Keep work/ for source files only
+work/**/*.log
+work/**/*.tmp
+work/**/*.temp
